@@ -1,9 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:inventory_app/components/barcode_scanner.dart';
+import 'package:inventory_app/core/components/unified_components.dart';
+import 'package:inventory_app/core/design/design_tokens.dart';
 import 'package:inventory_app/localization/S.dart';
 import 'package:inventory_app/models/location.dart';
 import 'package:inventory_app/services/db_helper.dart';
 import 'package:inventory_app/services/session_manager.dart';
+import 'package:lucide_icons/lucide_icons.dart';
 import 'package:provider/provider.dart';
 
 class LocationAddScreen extends StatefulWidget {
@@ -115,7 +118,7 @@ class _LocationAddScreenState extends State<LocationAddScreen> {
                             !session.isAdmin
                         ? null
                         : IconButton(
-                            icon: const Icon(Icons.qr_code_scanner),
+                            icon: const Icon(LucideIcons.qrCode),
                             onPressed: () async {
                               await Navigator.of(context).push(
                                 MaterialPageRoute(
@@ -134,7 +137,7 @@ class _LocationAddScreenState extends State<LocationAddScreen> {
                   validator: (value) =>
                       value == null || value.isEmpty ? s.code_required : null,
                 ),
-                const SizedBox(height: 12),
+                UnifiedComponents.fieldSpacing(),
                 TextFormField(
                   controller: _nameController,
                   decoration: InputDecoration(
@@ -142,7 +145,7 @@ class _LocationAddScreenState extends State<LocationAddScreen> {
                     border: const OutlineInputBorder(),
                   ),
                 ),
-                const SizedBox(height: 12),
+                UnifiedComponents.fieldSpacing(),
                 TextFormField(
                   controller: _occupationController,
                   decoration: InputDecoration(
@@ -150,7 +153,7 @@ class _LocationAddScreenState extends State<LocationAddScreen> {
                     border: const OutlineInputBorder(),
                   ),
                 ),
-                const SizedBox(height: 12),
+                UnifiedComponents.fieldSpacing(),
                 TextFormField(
                   controller: _typeController,
                   decoration: InputDecoration(
@@ -158,7 +161,7 @@ class _LocationAddScreenState extends State<LocationAddScreen> {
                     border: const OutlineInputBorder(),
                   ),
                 ),
-                const SizedBox(height: 12),
+                UnifiedComponents.fieldSpacing(),
                 TextFormField(
                   controller: _descriptionController,
                   decoration: InputDecoration(
@@ -167,11 +170,12 @@ class _LocationAddScreenState extends State<LocationAddScreen> {
                   ),
                   maxLines: 2,
                 ),
-                const SizedBox(height: 20),
-                FilledButton.icon(
+                UnifiedComponents.fieldSpacing(),
+                UnifiedComponents.primaryButton(
+                  text: s.save_location,
                   onPressed: _saveLocation,
-                  icon: const Icon(Icons.save),
-                  label: Text(s.save_location),
+                  icon: LucideIcons.save,
+                  isFullWidth: true,
                 ),
               ],
             ),

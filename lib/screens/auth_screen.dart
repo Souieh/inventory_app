@@ -1,3 +1,4 @@
+import 'package:lucide_icons/lucide_icons.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:inventory_app/localization/S.dart';
@@ -101,10 +102,14 @@ class _SignUpWidgetState extends State<SignUpWidget> {
     );
     try {
       await DBHelper().insertUser(newUser);
-      _showMessage(S.of(context).user_created_success);
-      widget.onSignUpComplete();
+      if (mounted) {
+        _showMessage(S.of(context).user_created_success);
+        widget.onSignUpComplete();
+      }
     } catch (e) {
-      _showMessage(S.of(context).error_creating_user(e.toString()));
+      if (mounted) {
+        _showMessage(S.of(context).error_creating_user(e.toString()));
+      }
     } finally {
       if (mounted) {
         setState(() {
@@ -128,7 +133,7 @@ class _SignUpWidgetState extends State<SignUpWidget> {
           children: [
             const CircleAvatar(
               radius: 40,
-              backgroundImage: AssetImage('assets/images/logo.png'),
+              backgroundImage: AssetImage('assets/images/new-logo.png'),
             ),
             Text(
               t.create_first_user,
@@ -193,11 +198,11 @@ class _LoginWidgetState extends State<LoginWidget> {
 
     User? user = await DBHelper().getUserByCode(code);
 
+    if (!mounted) return;
+
     setState(() {
       _loading = false;
     });
-
-    if (!context.mounted) return;
 
     final t = S.of(context);
 
@@ -217,38 +222,6 @@ class _LoginWidgetState extends State<LoginWidget> {
     Provider.of<SessionManager>(context, listen: false).login(user);
   }
 
-  Future<void> _confirmResetDB(BuildContext context) async {
-    final t = S.of(context);
-
-    final confirmed = await showDialog<bool>(
-      context: context,
-      builder: (_) => AlertDialog(
-        title: Text(t.reset_db),
-        content: Text(t.reset_db_confirm),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(context, false),
-            child: Text(t.cancel),
-          ),
-          FilledButton(
-            onPressed: () => Navigator.pop(context, true),
-            style: FilledButton.styleFrom(backgroundColor: Colors.red),
-            child: Text(t.reset),
-          ),
-        ],
-      ),
-    );
-
-    if (confirmed == true) {
-      await DBHelper().clearDatabase();
-      widget.onClear();
-      if (context.mounted) {
-        ScaffoldMessenger.of(
-          context,
-        ).showSnackBar(SnackBar(content: Text(t.db_reset_success)));
-      }
-    }
-  }
 
   @override
   Widget build(BuildContext context) {
@@ -268,7 +241,7 @@ class _LoginWidgetState extends State<LoginWidget> {
               const SizedBox(height: 24),
               const CircleAvatar(
                 radius: 40,
-                backgroundImage: AssetImage('assets/images/logo.png'),
+                backgroundImage: AssetImage('assets/images/new-logo.png'),
               ),
               Text(
                 t.user_auth,
@@ -295,15 +268,10 @@ class _LoginWidgetState extends State<LoginWidget> {
                       width: double.infinity,
                       child: FilledButton.icon(
                         onPressed: _tryLogin,
-                        icon: const Icon(Icons.login),
+                        icon: const Icon(LucideIcons.logIn),
                         label: Text(t.login),
                       ),
                     ),
-              ListTile(
-                leading: const Icon(Icons.delete_forever, color: Colors.red),
-                title: Text(t.reset_db),
-                onTap: () => _confirmResetDB(context),
-              ),
             ],
           ),
         ),

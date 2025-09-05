@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:lucide_icons/lucide_icons.dart';
 import 'package:inventory_app/components/barcode_scanner.dart';
+import 'package:inventory_app/core/components/unified_components.dart';
+import 'package:inventory_app/core/design/design_tokens.dart';
 import 'package:inventory_app/models/article.dart';
 import 'package:inventory_app/services/db_helper.dart';
 import 'package:inventory_app/services/session_manager.dart';
@@ -130,7 +133,7 @@ class _ArticleAddScreenState extends State<ArticleAddScreen> {
                                         !session.isAdmin
                                     ? null
                                     : IconButton(
-                                        icon: const Icon(Icons.qr_code_scanner),
+                                        icon: const Icon(LucideIcons.qrCode),
                                         onPressed: () async {
                                           await Navigator.of(context).push(
                                             MaterialPageRoute(
@@ -154,10 +157,10 @@ class _ArticleAddScreenState extends State<ArticleAddScreen> {
                                   : null,
                             ),
                           ),
-                          const SizedBox(width: 8),
+                          const SizedBox(width: 6),
                         ],
                       ),
-                      const SizedBox(height: 12),
+                      UnifiedComponents.fieldSpacing(),
                       TextFormField(
                         controller: _nameController,
                         decoration: InputDecoration(
@@ -165,7 +168,7 @@ class _ArticleAddScreenState extends State<ArticleAddScreen> {
                           border: const OutlineInputBorder(),
                         ),
                       ),
-                      const SizedBox(height: 12),
+                      UnifiedComponents.fieldSpacing(),
                       TextFormField(
                         controller: _locationController,
                         decoration: InputDecoration(
@@ -179,7 +182,7 @@ class _ArticleAddScreenState extends State<ArticleAddScreen> {
                                   !session.isAdmin
                               ? null
                               : IconButton(
-                                  icon: const Icon(Icons.qr_code_scanner),
+                                  icon: const Icon(LucideIcons.qrCode),
                                   onPressed: () async {
                                     await Navigator.of(context).push(
                                       MaterialPageRoute(
@@ -201,7 +204,7 @@ class _ArticleAddScreenState extends State<ArticleAddScreen> {
                             ? t.location_required
                             : null,
                       ),
-                      const SizedBox(height: 12),
+                      UnifiedComponents.fieldSpacing(),
                       Row(
                         children: [
                           Expanded(
@@ -224,7 +227,7 @@ class _ArticleAddScreenState extends State<ArticleAddScreen> {
                               keyboardType: TextInputType.number,
                             ),
                           ),
-                          const SizedBox(width: 12),
+                          const SizedBox(width: 8),
                           Expanded(
                             child: DropdownButtonFormField<String>(
                               value: _selectedCondition,
@@ -251,7 +254,7 @@ class _ArticleAddScreenState extends State<ArticleAddScreen> {
                           ),
                         ],
                       ),
-                      const SizedBox(height: 12),
+                      UnifiedComponents.fieldSpacing(),
                       TextFormField(
                         controller: _categoryController,
                         decoration: InputDecoration(
@@ -259,7 +262,7 @@ class _ArticleAddScreenState extends State<ArticleAddScreen> {
                           border: const OutlineInputBorder(),
                         ),
                       ),
-                      const SizedBox(height: 12),
+                      UnifiedComponents.fieldSpacing(),
                       TextFormField(
                         controller: _descriptionController,
                         decoration: InputDecoration(
@@ -268,11 +271,12 @@ class _ArticleAddScreenState extends State<ArticleAddScreen> {
                         ),
                         maxLines: 2,
                       ),
-                      const SizedBox(height: 20),
-                      FilledButton.icon(
+                      UnifiedComponents.fieldSpacing(),
+                      UnifiedComponents.primaryButton(
+                        text: t.save_article,
                         onPressed: _saveArticle,
-                        icon: const Icon(Icons.save),
-                        label: Text(t.save_article),
+                        icon: LucideIcons.save,
+                        isFullWidth: true,
                       ),
                       const Spacer(),
                     ],

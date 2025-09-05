@@ -1,10 +1,13 @@
+import 'package:lucide_icons/lucide_icons.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:inventory_app/components/theme_provider.dart';
 import 'package:inventory_app/localization/S.dart';
 import 'package:inventory_app/main.dart';
 import 'package:inventory_app/providers/dev_mode_provider.dart';
+import 'package:inventory_app/screens/database_selection_screen.dart';
 import 'package:inventory_app/services/db_helper.dart';
+import 'package:inventory_app/services/database_manager.dart';
 import 'package:inventory_app/services/export_data_as_excel.dart';
 import 'package:inventory_app/services/session_manager.dart';
 import 'package:provider/provider.dart';
@@ -54,7 +57,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 if (user != null) {
                   user.password = passwordController.text.trim();
                   await DBHelper().updateUser(user);
-                  if (context.mounted) {
+                  if (mounted) {
                     Navigator.pop(context, true);
                     ScaffoldMessenger.of(
                       context,
@@ -95,7 +98,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
     if (confirmed == true) {
       await DBHelper().clearDatabase();
-      if (context.mounted) {
+      if (mounted) {
         await context.read<SessionManager>().logout();
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(content: Text('${t.reset_database} successfully')),
@@ -108,19 +111,126 @@ class _SettingsScreenState extends State<SettingsScreen> {
     final t = S.of(context);
     try {
       await DBHelper().generateDummyData();
-      if (context.mounted) {
+      if (mounted) {
         ScaffoldMessenger.of(
           context,
         ).showSnackBar(SnackBar(content: Text(t.dummy_data_added)));
         await context.read<SessionManager>().logout();
       }
     } catch (e) {
-      if (context.mounted) {
+      if (mounted) {
         ScaffoldMessenger.of(
           context,
         ).showSnackBar(SnackBar(content: Text(t.failed_to_add_dummy_data)));
       }
     }
+  }
+
+  Future<void> _showDatabaseManagement(BuildContext context) async {
+    final databaseManager = DatabaseManager();
+    final currentDatabase = await databaseManager.getCurrentDatabase();
+    final allDatabases = await databaseManager.getAvailableDatabases();
+    
+    showDialog(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: const Text('Database Management'),
+        content: SizedBox(
+          width: double.maxFinite,
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                'Current Database:',
+                style: Theme.of(context).textTheme.titleSmall?.copyWith(
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+              const SizedBox(height: 8),
+              if (currentDatabase != null)
+                Card(
+                  child: ListTile(
+                    leading: const Icon(LucideIcons.database),
+                    title: Text(currentDatabase.displayName),
+                    subtitle: Text('Admin: ${currentDatabase.adminInfo}'),
+                  ),
+                )
+              else
+                const Text('No database selected'),
+              
+              const SizedBox(height: 16),
+              
+              Text(
+                'Available Databases:',
+                style: Theme.of(context).textTheme.titleSmall?.copyWith(
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+              const SizedBox(height: 8),
+              
+              SizedBox(
+                height: 200,
+                child: ListView.builder(
+                  itemCount: allDatabases.length,
+                  itemBuilder: (context, index) {
+                    final db = allDatabases[index];
+                    final isCurrent = currentDatabase?.name == db.name;
+                    
+                    return Card(
+                      margin: const EdgeInsets.only(bottom: 8),
+                      child: ListTile(
+                        leading: Icon(
+                          LucideIcons.database,
+                          color: isCurrent ? Colors.green : null,
+                        ),
+                        title: Text(db.displayName),
+                        subtitle: Text('Admin: ${db.adminInfo}'),
+                        trailing: isCurrent
+                            ? const Icon(LucideIcons.check, color: Colors.green)
+                            : null,
+                        onTap: isCurrent
+                            ? null
+                            : () async {
+                                await databaseManager.setCurrentDatabase(db.name);
+                                final dbHelper = DBHelper();
+                                await dbHelper.initializeDatabase(db.name);
+                                if (context.mounted) {
+                                  Navigator.pop(context);
+                                  ScaffoldMessenger.of(context).showSnackBar(
+                                    SnackBar(content: Text('Switched to ${db.displayName}')),
+                                  );
+                                }
+                              },
+                      ),
+                    );
+                  },
+                ),
+              ),
+            ],
+          ),
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context),
+            child: const Text('Close'),
+          ),
+          FilledButton(
+            onPressed: () {
+              Navigator.pop(context);
+              if (context.mounted) {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => const DatabaseSelectionScreen(),
+                  ),
+                );
+              }
+            },
+            child: const Text('Manage Databases'),
+          ),
+        ],
+      ),
+    );
   }
 
   Future<void> _logout(BuildContext context) async {
@@ -145,7 +255,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
       ),
     );
     if (confirm == true) {
-      if (context.mounted) {
+      if (mounted) {
         await context.read<SessionManager>().logout();
 
         // اغلق جميع الشاشات وارجع إلى الشاشة الرئيسية
@@ -288,16 +398,24 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   title: t.user,
                   children: [
                     ListTile(
-                      leading: const Icon(Icons.person),
+                      leading: const Icon(LucideIcons.user),
                       title: Text('${t.logged_in_as} $userCode'),
                     ),
                     ListTile(
-                      leading: const Icon(Icons.lock_reset),
+                      leading: const Icon(LucideIcons.key),
                       title: Text(t.change_password),
                       onTap: () => _changePasswordDialog(context),
                     ),
                     ListTile(
-                      leading: const Icon(Icons.logout, color: Colors.red),
+                      leading: const Icon(LucideIcons.database),
+                      title: const Text('Database Management'),
+                      onTap: () => _showDatabaseManagement(context),
+                    ),
+                    ListTile(
+                      leading: const Icon(
+                        LucideIcons.logOut,
+                        color: Colors.red,
+                      ),
                       title: Text(t.logout),
                       onTap: () => _logout(context),
                     ),
@@ -307,7 +425,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   title: t.appearance,
                   children: [
                     ListTile(
-                      leading: const Icon(Icons.color_lens),
+                      leading: const Icon(LucideIcons.palette),
                       title: Text(t.theme),
                       trailing: DropdownButton<ThemeMode>(
                         value: currentTheme,
@@ -338,7 +456,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   title: t.language,
                   children: [
                     ListTile(
-                      leading: const Icon(Icons.language),
+                      leading: const Icon(LucideIcons.languages),
                       title: Text(t.language),
                       trailing: DropdownButton<Locale>(
                         value: _getEffectiveLocale(currentLocale),
@@ -382,7 +500,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   title: t.data,
                   children: [
                     ListTile(
-                      leading: const Icon(Icons.file_download),
+                      leading: const Icon(LucideIcons.download),
                       title: Text(t.export_excel),
                       onTap: () => exportDataAsExcel(context),
                     ),
@@ -394,7 +512,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     children: [
                       ListTile(
                         leading: const Icon(
-                          Icons.delete_forever,
+                          LucideIcons.trash2,
                           color: Colors.red,
                         ),
                         title: Text(t.reset_database),
@@ -404,11 +522,42 @@ class _SettingsScreenState extends State<SettingsScreen> {
                           context.watch<DevModeProvider>().enabled)
                         ListTile(
                           leading: const Icon(
-                            Icons.add_circle_outline,
+                            LucideIcons.plus,
                             color: Colors.green,
                           ),
                           title: Text(t.useDummyData),
                           onTap: () => useDummyData(context),
+                        ),
+                      if (kDebugMode ||
+                          context.watch<DevModeProvider>().enabled)
+                        Container(
+                          margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+                          padding: const EdgeInsets.all(12),
+                          decoration: BoxDecoration(
+                            color: Colors.orange.withValues(alpha: 0.1),
+                            border: Border.all(color: Colors.orange.withValues(alpha: 0.3)),
+                            borderRadius: BorderRadius.circular(8),
+                          ),
+                          child: Row(
+                            children: [
+                              Icon(
+                                LucideIcons.alertTriangle,
+                                color: Colors.orange,
+                                size: 16,
+                              ),
+                              const SizedBox(width: 8),
+                              Expanded(
+                                child: Text(
+                                  'Warning: This will erase all existing data. Credentials for dummy db are username: admin, password: admin',
+                                  style: TextStyle(
+                                    fontSize: 12,
+                                    color: Colors.orange.shade700,
+                                    fontWeight: FontWeight.w500,
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
                         ),
                     ],
                   ),
@@ -416,18 +565,20 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   title: t.about,
                   children: [
                     ListTile(
-                      leading: const Icon(Icons.info_outline),
+                      leading: const Icon(LucideIcons.info),
                       title: Text(t.app_name),
                       subtitle: const Text('Inventory Tracker @ 2025'),
                     ),
                     ListTile(
-                      leading: const Icon(Icons.update),
+                      leading: const Icon(
+                        LucideIcons.refreshCw,
+                      ),
                       title: Text(t.version),
                       subtitle: const Text('v1.1'),
                       onTap: () => handleDevTap(context),
                     ),
                     ListTile(
-                      leading: const Icon(Icons.code),
+                      leading: const Icon(LucideIcons.code),
                       title: Text(t.developed_by),
                       subtitle: const Text('Souieh'),
                       onTap: _openGitHub,
@@ -439,12 +590,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     title: t.dev_mode, // أضف في ملف الترجمة "وضع المطور"
                     children: [
                       ListTile(
-                        leading: const Icon(Icons.lock),
+                        leading: const Icon(LucideIcons.lock),
                         title: Text(t.change_dev_passkey),
                         onTap: () => _showChangePasskeyDialog(context),
                       ),
                       ListTile(
-                        leading: const Icon(Icons.toggle_off),
+                        leading: const Icon(
+                          LucideIcons.toggleRight,
+                        ),
                         title: Text(t.disable_dev_mode),
                         onTap: () => _confirmDisableDevMode(context),
                       ),

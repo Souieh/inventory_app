@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:path/path.dart';
 import 'package:sqflite/sqflite.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/article.dart';
 import '../models/location.dart';
@@ -10,6 +11,7 @@ import '../models/user.dart';
 class DBHelper {
   static final DBHelper _instance = DBHelper._internal();
   static Database? _database;
+  static String? _currentDatabaseName;
 
   DBHelper._internal();
   factory DBHelper() => _instance;
@@ -19,6 +21,16 @@ class DBHelper {
     return _database!;
   }
 
+  // Initialize database with specific name
+  Future<void> initializeDatabase(String databaseName) async {
+    _currentDatabaseName = databaseName;
+    _database = null; // Reset current database
+    await database; // Initialize new database
+  }
+
+  // Get current database name
+  String? get currentDatabaseName => _currentDatabaseName;
+
   Future<void> _onUpgrade(Database db, int oldVersion, int newVersion) async {
     if (oldVersion < newVersion) {
       // Upgrade logic here
@@ -27,7 +39,8 @@ class DBHelper {
 
   Future<Database?> _initDB() async {
     final dbPath = await getDatabasesPath();
-    final path = join(dbPath, 'inventory.db');
+    final dbName = _currentDatabaseName ?? 'inventory';
+    final path = join(dbPath, '$dbName.db');
 
     _database = await openDatabase(
       path,
@@ -60,6 +73,13 @@ class DBHelper {
           )
         ''');
 
+        // Add indexes for better query performance
+        await db.execute('CREATE INDEX idx_articles_agent_code ON articles(agentCode)');
+        await db.execute('CREATE INDEX idx_articles_category ON articles(category)');
+        await db.execute('CREATE INDEX idx_articles_location ON articles(location)');
+        await db.execute('CREATE INDEX idx_articles_condition ON articles(condition)');
+        await db.execute('CREATE INDEX idx_articles_created_at ON articles(createdAt)');
+
         await db.execute('''
           CREATE TABLE locations (
             code TEXT PRIMARY KEY,
@@ -73,6 +93,10 @@ class DBHelper {
             FOREIGN KEY (agentCode) REFERENCES users(code)
           )
         ''');
+
+        // Add indexes for locations table
+        await db.execute('CREATE INDEX idx_locations_agent_code ON locations(agentCode)');
+        await db.execute('CREATE INDEX idx_locations_created_at ON locations(createdAt)');
       },
       onUpgrade: _onUpgrade,
     );
@@ -176,6 +200,8 @@ class DBHelper {
     String? agentCode,
     String? category,
     String? location,
+    int? limit,
+    int? offset,
   }) async {
     final db = await database;
     String where = '';
@@ -200,6 +226,9 @@ class DBHelper {
       'articles',
       where: where.isNotEmpty ? where : null,
       whereArgs: whereArgs.isNotEmpty ? whereArgs : null,
+      limit: limit,
+      offset: offset,
+      orderBy: 'createdAt DESC',
     );
     return List.generate(maps.length, (i) => Article.fromMap(maps[i]));
   }

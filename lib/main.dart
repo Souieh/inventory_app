@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:inventory_app/components/theme_provider.dart';
 import 'package:inventory_app/myapp.dart';
 import 'package:inventory_app/providers/dev_mode_provider.dart';
+import 'package:inventory_app/providers/data_provider.dart';
 import 'package:inventory_app/services/session_manager.dart';
 import 'package:provider/provider.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
@@ -34,6 +35,11 @@ void main() async {
         ChangeNotifierProvider(create: (_) => ThemeProvider()),
         ChangeNotifierProvider(create: (_) => LocaleProvider()),
         ChangeNotifierProvider(create: (_) => DevModeProvider()),
+        ChangeNotifierProxyProvider<SessionManager, DataProvider>(
+          create: (_) => DataProvider(SessionManager()),
+          update: (_, sessionManager, previous) => 
+            previous ?? DataProvider(sessionManager),
+        ),
       ],
       child: const MyApp(),
     ),

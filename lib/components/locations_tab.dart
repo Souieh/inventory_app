@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:inventory_app/localization/S.dart';
 import 'package:inventory_app/screens/location_add_screen.dart';
 import 'package:inventory_app/services/session_manager.dart';
+import 'package:lucide_icons/lucide_icons.dart';
 import 'package:provider/provider.dart';
 
 import '../models/location.dart';
@@ -84,10 +85,10 @@ class _LocationsTabState extends State<LocationsTab> {
                 t.noLocationsFound,
                 style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
               ),
-              const SizedBox(height: 16),
+              const SizedBox(height: 8),
               FilledButton.icon(
                 onPressed: _goToAddScreen,
-                icon: const Icon(Icons.barcode_reader),
+                icon: const Icon(LucideIcons.qrCode),
                 label: Text(t.addLocation),
               ),
             ],
@@ -113,13 +114,13 @@ class _LocationsTabState extends State<LocationsTab> {
                         onPressed: () {
                           _fetchLocations(reset: true);
                         },
-                        icon: const Icon(Icons.refresh, size: 18),
+                        icon: const Icon(LucideIcons.refreshCw, size: 18),
                         label: Text(t.refresh),
                       ),
                       // زر المسح مع نص وحجم أصغر
                       FilledButton.icon(
                         onPressed: _goToAddScreen,
-                        icon: const Icon(Icons.barcode_reader, size: 18),
+                        icon: const Icon(LucideIcons.qrCode, size: 18),
                         label: Text(t.addLocation),
                       ),
                     ],

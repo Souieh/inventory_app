@@ -1,0 +1,637 @@
+Launching lib/main.dart on 2412DPC0AG in debug mode...
+Running Gradle task 'assembleDebug'...                             30.7s
+✓ Built build/app/outputs/flutter-apk/app-debug.apk
+Installing build/app/outputs/flutter-apk/app-debug.apk...       
+D/FlutterJNI(32185): Beginning load of flutter...
+D/FlutterJNI(32185): flutter (null) was loaded normally!
+I/flutter (32185): [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+I/flutter (32185): Users count: 1
+Installing build/app/outputs/flutter-apk/app-debug.apk...           6.2s
+D/FlutterJNI( 5025): Beginning load of flutter...
+D/FlutterJNI( 5025): flutter (null) was loaded normally!
+I/flutter ( 5025): [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+I/flutter ( 5025): Users count: 1
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+I/Choreographer( 5025): Skipped 57 frames!  The application may be doing too much work on its main thread.
+D/UserSceneDetector( 5025): invoke error.
+D/SurfaceView( 5025): UPDATE Surface(name=SurfaceView[com.souieh.inventory_app/com.souieh.inventory_app.MainActivity]#10616)/@0x31136b7, mIsProjectionMode = false
+D/VRI[MainActivity]( 5025): Setup new sync=wmsSync-VRI[MainActivity]#1
+D/UserSceneDetector( 5025): invoke error.
+D/HWUI    ( 5025): makeCurrent grContext:0xb4000076e323fe10 reset mTextureAvailable
+D/h.inventory_app( 5025): MiuiProcessManagerServiceStub setSchedFifo
+I/MiuiProcessManagerImpl( 5025): setSchedFifo pid:5025, mode:3
+W/libc    ( 5025): Access denied finding property "ro.vendor.display.iris_x7.support"
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/BLASTBufferQueue( 5025): [VRI[MainActivity]#0](f:0,a:1) acquireNextBufferLocked size=1220x2712 mFrameNumber=1 applyTransaction=true mTimestamp=59699940706250(auto) mPendingTransactions.size=0 graphicBufferId=21582210662416 transform=0
+D/VRI[MainActivity]( 5025): vri.reportDrawFinished
+W/Looper  ( 5025): PerfMonitor doFrame : time=17ms vsyncFrame=1507706 latency=477ms procState=-1 historyMsgCount=11 (msgIndex=1 wall=120ms seq=11 running=31ms runnable=7ms late=693ms h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver)
+Syncing files to device 2412DPC0AG...                           
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+I/HandWritingStubImpl( 5025): refreshLastKeyboardType: 1
+I/HandWritingStubImpl( 5025): getCurrentKeyboardType: 1
+I/HandWritingStubImpl( 5025): getCurrentKeyboardType: 1
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+I/HandWritingStubImpl( 5025): getCurrentKeyboardType: 1
+Syncing files to device 2412DPC0AG...                              120ms
+
+Flutter run key commands.
+r Hot reload. 🔥🔥🔥
+R Hot restart.
+h List all available interactive commands.
+d Detach (terminate "flutter run" but leave application running).
+c Clear the screen
+q Quit (terminate the application on the device).
+
+A Dart VM Service on 2412DPC0AG is available at: http://127.0.0.1:33577/McdldyDshcw=/
+The Flutter DevTools debugger and profiler on 2412DPC0AG is available at: http://127.0.0.1:9101?uri=http://127.0.0.1:33577/McdldyDshcw=/
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59700720, downTime=59700720, phoneEventTime=21:00:20.923 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59700781, downTime=59700720, phoneEventTime=21:00:20.984 } moveCount:1
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+I/ImeTracker( 5025): com.souieh.inventory_app:e520ef00: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/HandWritingStubImpl( 5025): refreshLastKeyboardType: 1
+I/HandWritingStubImpl( 5025): getCurrentKeyboardType: 1
+D/InputMethodManager( 5025): showSoftInput() view=io.flutter.embedding.android.FlutterView{1d04d3a VFED..... .F....ID 0,0-1220,2712 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+W/libc    ( 5025): Access denied finding property "ro.vendor.display.iris_x7.support"
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/InputConnectionAdaptor( 5025): The input method toggled cursor monitoring on
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/InsetsController( 5025): show(ime(), fromIme=true)
+D/ViewRootImplStubImpl( 5025): requestedTypes: 8
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationStart
+W/InteractionJankMonitor( 5025): Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.souieh.inventory_app
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.0
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.011803373
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.0436275
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.089116156
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.14336576
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.20264229
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.26414025
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.32577696
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.38606203
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.4439493
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.49873725
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.5500044
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.59753597
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.641255
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.68119395
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.71747375
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.7502561
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.77975154
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.8061869
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.82979226
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.85080326
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.8694545
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.8859629
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9005419
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9133852
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.92467594
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.93458176
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.94325674
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.95084125
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.95746195
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9632315
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.968253
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.97261685
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9764045
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9796883
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9825319
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.984991
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9871157
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.98894936
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99053025
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99189174
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9930633
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9940706
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99493575
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9956781
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9963145
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99685967
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9973263
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9977254
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9980665
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99835765
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99860597
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9988176
+E/LB      ( 5025): fail to open file: No such file or directory
+E/LB      ( 5025): fail to open node: No such file or directory
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 1.0
+D/ViewRootImplStubImpl( 5025): onAnimationEnd,canceled: false
+D/InsetsController( 5025): cancelAnimation of types: 8, animType: 0, host: com.souieh.inventory_app/com.souieh.inventory_app.MainActivity invokeCallback=false reason=android.view.InsetsController.notifyFinished:1792 android.view.InsetsAnimationControlImpl.applyChangeInsets:310 android.view.InsetsController.lambda$new$3:870 android.view.InsetsController.$r8$lambda$meqKUiuVHZJFS86fhQQzBBmdABw:0 android.view.InsetsController$$ExternalSyntheticLambda11.run:0 android.view.Choreographer$CallbackRecord.run:1821 android.view.Choreographer$CallbackRecord.run:1830 android.view.Choreographer.doCallbacks:1318 android.view.Choreographer.doFrame:1187 android.view.Choreographer$FrameDisplayEventReceiver.run:1789 
+I/ImeTracker( 5025): com.souieh.inventory_app:e520ef00: onShown
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59703284, downTime=59703284, phoneEventTime=21:00:23.487 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59703344, downTime=59703284, phoneEventTime=21:00:23.547 } moveCount:1
+I/HandWritingStubImpl( 5025): getCurrentKeyboardType: 1
+I/ImeTracker( 5025): com.souieh.inventory_app:fe797a3e: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InputMethodManager( 5025): showSoftInput() view=io.flutter.embedding.android.FlutterView{1d04d3a VFED..... .F...... 0,0-1220,2712 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+W/RemoteInputConnectionImpl( 5025): getSurroundingText on inactive InputConnection
+W/RemoteInputConnectionImpl( 5025): getTextBeforeCursor on inactive InputConnection
+D/InputConnectionAdaptor( 5025): The input method toggled cursor monitoring on
+D/InputConnectionAdaptor( 5025): The input method toggled cursor monitoring off
+D/ProfileInstaller( 5025): Installing profile for com.souieh.inventory_app
+D/InputConnectionAdaptor( 5025): The input method toggled cursor monitoring on
+D/InsetsController( 5025): show(ime(), fromIme=true)
+I/ImeTracker( 5025): com.souieh.inventory_app:fe797a3e: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+E/h.inventory_app( 5025): FrameInsert open fail: No such file or directory
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59705845, downTime=59705845, phoneEventTime=21:00:26.048 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59705917, downTime=59705845, phoneEventTime=21:00:26.121 } moveCount:0
+W/WindowOnBackDispatcher( 5025): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 5025): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/ImeTracker( 5025): com.souieh.inventory_app:2c5894d4: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InputConnectionAdaptor( 5025): The input method toggled cursor monitoring off
+D/InsetsController( 5025): hide(ime(), fromIme=true)
+D/ViewRootImplStubImpl( 5025): requestedTypes: 8
+D/ViewRootImplStubImpl( 5025): onAnimationStart
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.0
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.013322781
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.048940357
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.0992184
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.1584146
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.22227994
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.28770524
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.35248107
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.4150769
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.47447008
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.53004295
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.5814638
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.6286023
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.67149067
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.71026045
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.7451174
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.77631205
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.80410665
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.8287805
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.8506171
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.8698817
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.8868321
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.90171176
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.91474444
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.92613804
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.93608403
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9447479
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.95228434
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9588325
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9645115
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.96943206
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.97369015
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9773706
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.98054945
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9832928
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9856581
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9876958
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9894499
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9909586
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9922555
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9933696
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.994326
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9951465
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9958501
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99645305
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99696976
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99741215
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9977907
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9981146
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9983915
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9986282
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9988304
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 1.0
+D/ViewRootImplStubImpl( 5025): onAnimationEnd,canceled: false
+D/InsetsController( 5025): cancelAnimation of types: 8, animType: 1, host: com.souieh.inventory_app/com.souieh.inventory_app.MainActivity invokeCallback=false reason=android.view.InsetsController.notifyFinished:1792 android.view.InsetsAnimationControlImpl.applyChangeInsets:310 android.view.InsetsController.lambda$new$3:870 android.view.InsetsController.$r8$lambda$meqKUiuVHZJFS86fhQQzBBmdABw:0 android.view.InsetsController$$ExternalSyntheticLambda11.run:0 android.view.Choreographer$CallbackRecord.run:1821 android.view.Choreographer$CallbackRecord.run:1830 android.view.Choreographer.doCallbacks:1318 android.view.Choreographer.doFrame:1187 android.view.Choreographer$FrameDisplayEventReceiver.run:1789 
+I/ImeTracker( 5025): com.souieh.inventory_app:2f9bfe: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+I/ImeTracker( 5025): com.souieh.inventory_app:2c5894d4: onHidden
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59707129, downTime=59707129, phoneEventTime=21:00:27.332 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59707190, downTime=59707129, phoneEventTime=21:00:27.393 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59708195, downTime=59708195, phoneEventTime=21:00:28.398 } moveCount:0
+W/h.inventory_app( 5025): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~jMoO8yVqIfk2Uh77mAwc2g==/com.google.android.marvin.talkback-Mg5Fiifx2CTdEFNgjq4DFQ==/base.apk' with 1 weak references
+W/h.inventory_app( 5025): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~jMoO8yVqIfk2Uh77mAwc2g==/com.google.android.marvin.talkback-Mg5Fiifx2CTdEFNgjq4DFQ==/split_config.arm64_v8a.apk' with 1 weak references
+W/h.inventory_app( 5025): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~WC9VZNG7mhXnQBNR7qtJyA==/com.google.android.apps.translate-mdX1VcvMs064k_3zNf6yAA==/base.apk' with 1 weak references
+W/h.inventory_app( 5025): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Jf5UjWJ-p7SlOAVLd18fTA==/com.openai.chatgpt-P97e9h3_4TVIheAawZT9yQ==/base.apk' with 1 weak references
+W/h.inventory_app( 5025): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Jf5UjWJ-p7SlOAVLd18fTA==/com.openai.chatgpt-P97e9h3_4TVIheAawZT9yQ==/split_config.arm64_v8a.apk' with 1 weak references
+W/h.inventory_app( 5025): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Jf5UjWJ-p7SlOAVLd18fTA==/com.openai.chatgpt-P97e9h3_4TVIheAawZT9yQ==/split_config.en.apk' with 1 weak references
+W/h.inventory_app( 5025): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Jf5UjWJ-p7SlOAVLd18fTA==/com.openai.chatgpt-P97e9h3_4TVIheAawZT9yQ==/split_config.xxhdpi.apk' with 1 weak references
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59708303, downTime=59708195, phoneEventTime=21:00:28.507 } moveCount:9
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59709124, downTime=59709124, phoneEventTime=21:00:29.327 } moveCount:0
+I/PowerHalWrapper( 5025): PowerHalWrapper.getInstance 
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59709239, downTime=59709124, phoneEventTime=21:00:29.442 } moveCount:11
+I/ScrollIdentify( 5025): on fling
+I/PowerHalWrapper( 5025): PowerHalWrapper.getInstance 
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59709734, downTime=59709734, phoneEventTime=21:00:29.938 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59709866, downTime=59709734, phoneEventTime=21:00:30.070 } moveCount:11
+I/ScrollIdentify( 5025): on fling
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59710592, downTime=59710592, phoneEventTime=21:00:30.796 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59710759, downTime=59710592, phoneEventTime=21:00:30.963 } moveCount:17
+I/ScrollIdentify( 5025): on fling
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59714292, downTime=59714292, phoneEventTime=21:00:34.496 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59714470, downTime=59714292, phoneEventTime=21:00:34.673 } moveCount:20
+I/ScrollIdentify( 5025): on fling
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59715407, downTime=59715407, phoneEventTime=21:00:35.611 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59715521, downTime=59715407, phoneEventTime=21:00:35.724 } moveCount:11
+I/ScrollIdentify( 5025): on fling
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59715924, downTime=59715924, phoneEventTime=21:00:36.127 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59716071, downTime=59715924, phoneEventTime=21:00:36.274 } moveCount:14
+I/ScrollIdentify( 5025): on fling
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59717192, downTime=59717192, phoneEventTime=21:00:37.395 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59717256, downTime=59717192, phoneEventTime=21:00:37.459 } moveCount:5
+I/ScrollIdentify( 5025): on fling
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59717440, downTime=59717440, phoneEventTime=21:00:37.644 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59717645, downTime=59717440, phoneEventTime=21:00:37.848 } moveCount:16
+I/ScrollIdentify( 5025): on fling
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59717865, downTime=59717865, phoneEventTime=21:00:38.068 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59718188, downTime=59717865, phoneEventTime=21:00:38.391 } moveCount:35
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59718408, downTime=59718408, phoneEventTime=21:00:38.612 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59718533, downTime=59718408, phoneEventTime=21:00:38.736 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59719115, downTime=59719115, phoneEventTime=21:00:39.318 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59719170, downTime=59719115, phoneEventTime=21:00:39.373 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59719244, downTime=59719244, phoneEventTime=21:00:39.447 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59719303, downTime=59719244, phoneEventTime=21:00:39.506 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59719362, downTime=59719362, phoneEventTime=21:00:39.565 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59719435, downTime=59719362, phoneEventTime=21:00:39.638 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59719472, downTime=59719472, phoneEventTime=21:00:39.676 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59719574, downTime=59719472, phoneEventTime=21:00:39.777 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59719611, downTime=59719611, phoneEventTime=21:00:39.815 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59719684, downTime=59719611, phoneEventTime=21:00:39.888 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59719728, downTime=59719728, phoneEventTime=21:00:39.931 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59719831, downTime=59719728, phoneEventTime=21:00:40.034 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59719875, downTime=59719875, phoneEventTime=21:00:40.079 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59719963, downTime=59719875, phoneEventTime=21:00:40.167 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59719992, downTime=59719992, phoneEventTime=21:00:40.195 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59720081, downTime=59719992, phoneEventTime=21:00:40.284 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59720117, downTime=59720117, phoneEventTime=21:00:40.321 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59720205, downTime=59720117, phoneEventTime=21:00:40.408 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59720432, downTime=59720432, phoneEventTime=21:00:40.636 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59720512, downTime=59720432, phoneEventTime=21:00:40.715 } moveCount:3
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59720556, downTime=59720556, phoneEventTime=21:00:40.759 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59720622, downTime=59720556, phoneEventTime=21:00:40.826 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59720674, downTime=59720674, phoneEventTime=21:00:40.877 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59720754, downTime=59720674, phoneEventTime=21:00:40.958 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59720776, downTime=59720776, phoneEventTime=21:00:40.979 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59720872, downTime=59720776, phoneEventTime=21:00:41.076 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59720953, downTime=59720953, phoneEventTime=21:00:41.156 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59721011, downTime=59720953, phoneEventTime=21:00:41.214 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59721055, downTime=59721055, phoneEventTime=21:00:41.259 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59721150, downTime=59721055, phoneEventTime=21:00:41.353 } moveCount:2
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59721187, downTime=59721187, phoneEventTime=21:00:41.390 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59721385, downTime=59721187, phoneEventTime=21:00:41.588 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59721429, downTime=59721429, phoneEventTime=21:00:41.632 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59721650, downTime=59721429, phoneEventTime=21:00:41.853 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59721678, downTime=59721678, phoneEventTime=21:00:41.881 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59721781, downTime=59721678, phoneEventTime=21:00:41.984 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59722177, downTime=59722177, phoneEventTime=21:00:42.380 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59722265, downTime=59722177, phoneEventTime=21:00:42.468 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59722325, downTime=59722325, phoneEventTime=21:00:42.529 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59722397, downTime=59722325, phoneEventTime=21:00:42.600 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59722448, downTime=59722448, phoneEventTime=21:00:42.651 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59722544, downTime=59722448, phoneEventTime=21:00:42.748 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59722587, downTime=59722587, phoneEventTime=21:00:42.790 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59722683, downTime=59722587, phoneEventTime=21:00:42.886 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59722727, downTime=59722727, phoneEventTime=21:00:42.931 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59722837, downTime=59722727, phoneEventTime=21:00:43.040 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59722881, downTime=59722881, phoneEventTime=21:00:43.084 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59722976, downTime=59722881, phoneEventTime=21:00:43.180 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59723145, downTime=59723145, phoneEventTime=21:00:43.349 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59723269, downTime=59723145, phoneEventTime=21:00:43.472 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59723650, downTime=59723650, phoneEventTime=21:00:43.854 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59723746, downTime=59723650, phoneEventTime=21:00:43.949 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59723804, downTime=59723804, phoneEventTime=21:00:44.007 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59723885, downTime=59723804, phoneEventTime=21:00:44.089 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59723951, downTime=59723951, phoneEventTime=21:00:44.155 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59724032, downTime=59723951, phoneEventTime=21:00:44.235 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59724083, downTime=59724083, phoneEventTime=21:00:44.286 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59724178, downTime=59724083, phoneEventTime=21:00:44.382 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59724215, downTime=59724215, phoneEventTime=21:00:44.418 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59724296, downTime=59724215, phoneEventTime=21:00:44.499 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59724362, downTime=59724362, phoneEventTime=21:00:44.565 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59724435, downTime=59724362, phoneEventTime=21:00:44.639 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59724758, downTime=59724758, phoneEventTime=21:00:44.962 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59724838, downTime=59724758, phoneEventTime=21:00:45.041 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59726009, downTime=59726009, phoneEventTime=21:00:46.212 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59726109, downTime=59726009, phoneEventTime=21:00:46.313 } moveCount:0
+I/HandWritingStubImpl( 5025): getCurrentKeyboardType: 1
+I/ImeTracker( 5025): com.souieh.inventory_app:55f27c32: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InputMethodManager( 5025): showSoftInput() view=io.flutter.embedding.android.FlutterView{1d04d3a VFED..... .F...... 0,0-1220,2712 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/AssistStructure( 5025): Flattened final assist data: 428 bytes, containing 1 windows, 3 views
+D/InputConnectionAdaptor( 5025): The input method toggled cursor monitoring on
+D/InsetsController( 5025): show(ime(), fromIme=true)
+D/ViewRootImplStubImpl( 5025): requestedTypes: 8
+D/ViewRootImplStubImpl( 5025): onAnimationStart
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.0
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.011816677
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.043674402
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.08920612
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.1435004
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.20281115
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.26433584
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.32598895
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.3862773
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.44414943
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.4989379
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.5502015
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.5977229
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.6414373
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.68137234
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.71764964
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.750433
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.7799248
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.806347
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.82994336
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.8509458
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.8695829
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.8860783
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9006413
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.91347003
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.92474836
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9346433
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9433091
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9508843
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9574972
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9632611
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.96827775
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9726378
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.97642314
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.97970486
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9825461
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.98500323
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.98712635
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9889586
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9905383
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9918988
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9930697
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9940762
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9949406
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99568224
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99631804
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99686265
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9973287
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9977273
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99806786
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9983586
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9986067
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99881816
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 1.0
+D/ViewRootImplStubImpl( 5025): onAnimationEnd,canceled: false
+D/InsetsController( 5025): cancelAnimation of types: 8, animType: 0, host: com.souieh.inventory_app/com.souieh.inventory_app.MainActivity invokeCallback=false reason=android.view.InsetsController.notifyFinished:1792 android.view.InsetsAnimationControlImpl.applyChangeInsets:310 android.view.InsetsController.lambda$new$3:870 android.view.InsetsController.$r8$lambda$meqKUiuVHZJFS86fhQQzBBmdABw:0 android.view.InsetsController$$ExternalSyntheticLambda11.run:0 android.view.Choreographer$CallbackRecord.run:1821 android.view.Choreographer$CallbackRecord.run:1830 android.view.Choreographer.doCallbacks:1318 android.view.Choreographer.doFrame:1187 android.view.Choreographer$FrameDisplayEventReceiver.run:1789 
+I/ImeTracker( 5025): com.souieh.inventory_app:55f27c32: onShown
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59727602, downTime=59727602, phoneEventTime=21:00:47.805 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59727907, downTime=59727602, phoneEventTime=21:00:48.110 } moveCount:0
+I/ImeTracker( 5025): com.souieh.inventory_app:e3827a4d: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 5025): hide(ime(), fromIme=true)
+D/InputConnectionAdaptor( 5025): The input method toggled cursor monitoring off
+D/ViewRootImplStubImpl( 5025): requestedTypes: 8
+D/ViewRootImplStubImpl( 5025): onAnimationStart
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.0
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.013314587
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.048923694
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.0991949
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.15839486
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.2222663
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.28769475
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.35246938
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.41505367
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.47443473
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.5299893
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.5813893
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.6285401
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.6714491
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.7102344
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.7451076
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.7763115
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.8041134
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.8287894
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.85061944
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.86987275
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.88681585
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9016922
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9147227
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.926115
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9360568
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.944718
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.95225257
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9587971
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9644753
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9693957
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.97365594
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9773398
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.98052293
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.98326975
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.98563844
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9876794
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9894362
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9909472
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.992246
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99336153
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99431926
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99514097
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99584556
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99644935
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99696654
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99740934
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9977883
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9981125
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.99838966
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.9986266
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 0.998829
+D/ViewRootImplStubImpl( 5025): onAnimationUpdate, value: 1.0
+D/ViewRootImplStubImpl( 5025): onAnimationEnd,canceled: false
+D/InsetsController( 5025): cancelAnimation of types: 8, animType: 1, host: com.souieh.inventory_app/com.souieh.inventory_app.MainActivity invokeCallback=false reason=android.view.InsetsController.notifyFinished:1792 android.view.InsetsAnimationControlImpl.applyChangeInsets:310 android.view.InsetsController.lambda$new$3:870 android.view.InsetsController.$r8$lambda$meqKUiuVHZJFS86fhQQzBBmdABw:0 android.view.InsetsController$$ExternalSyntheticLambda11.run:0 android.view.Choreographer$CallbackRecord.run:1821 android.view.Choreographer$CallbackRecord.run:1830 android.view.Choreographer.doCallbacks:1318 android.view.Choreographer.doFrame:1187 android.view.Choreographer$FrameDisplayEventReceiver.run:1789 
+I/ImeTracker( 5025): com.souieh.inventory_app:fa61842b: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+I/ImeTracker( 5025): com.souieh.inventory_app:e3827a4d: onHidden
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59729048, downTime=59729048, phoneEventTime=21:00:49.251 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59729055, downTime=59729048, phoneEventTime=21:00:49.259 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=59729829, downTime=59729829, phoneEventTime=21:00:50.033 } moveCount:0
+I/MIUIInput( 5025): [MotionEvent] ViewRootImpl windowName 'com.souieh.inventory_app/com.souieh.inventory_app.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=59729914, downTime=59729829, phoneEventTime=21:00:50.117 } moveCount:5
+I/ScrollIdentify( 5025): on fling
+D/BLASTBufferQueue( 5025): [SurfaceView[com.souieh.inventory_app/com.souieh.inventory_app.MainActivity]#1](f:0,a:2) destructor()
+D/BufferQueueConsumer( 5025): [SurfaceView[com.souieh.inventory_app/com.souieh.inventory_app.MainActivity]#1(BLAST Consumer)1](id:13a100000001,api:0,p:-1,c:5025) disconnect
+D/BLASTBufferQueue( 5025): [VRI[MainActivity]#0](f:0,a:2) destructor()
+D/BufferQueueConsumer( 5025): [VRI[MainActivity]#0(BLAST Consumer)0](id:13a100000000,api:0,p:-1,c:5025) disconnect
+D/MbrainDebugManagerImpl( 5025): MBrainCallback unRegisterCallback
+D/ActivityThread( 5025): Fail to check app heapsize due to java.lang.NoSuchMethodException: dalvik.system.VMRuntime.getBlockingGcCountForAlloc []
+Lost connection to device.

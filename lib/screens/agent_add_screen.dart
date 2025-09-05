@@ -1,4 +1,7 @@
+import 'package:lucide_icons/lucide_icons.dart';
 import 'package:flutter/material.dart';
+import 'package:inventory_app/core/components/unified_components.dart';
+import 'package:inventory_app/core/design/design_tokens.dart';
 import 'package:inventory_app/localization/S.dart';
 import 'package:inventory_app/models/user.dart';
 import 'package:inventory_app/services/db_helper.dart';
@@ -98,7 +101,7 @@ class _AgentAddScreenState extends State<AgentAddScreen> {
                   validator: (value) =>
                       value == null || value.isEmpty ? t.code_required : null,
                 ),
-                const SizedBox(height: 12),
+                UnifiedComponents.fieldSpacing(),
                 TextFormField(
                   controller: _nameController,
                   decoration: InputDecoration(
@@ -106,7 +109,7 @@ class _AgentAddScreenState extends State<AgentAddScreen> {
                     border: const OutlineInputBorder(),
                   ),
                 ),
-                const SizedBox(height: 12),
+                UnifiedComponents.fieldSpacing(),
                 TextFormField(
                   controller: _descriptionController,
                   decoration: InputDecoration(
@@ -114,7 +117,7 @@ class _AgentAddScreenState extends State<AgentAddScreen> {
                     border: const OutlineInputBorder(),
                   ),
                 ),
-                const SizedBox(height: 12),
+                UnifiedComponents.fieldSpacing(),
                 TextFormField(
                   controller: _passwordController,
                   decoration: InputDecoration(
@@ -126,13 +129,14 @@ class _AgentAddScreenState extends State<AgentAddScreen> {
                       : null,
                   obscureText: true,
                 ),
-                const SizedBox(height: 20),
+                UnifiedComponents.fieldSpacing(),
                 _isSaving
                     ? const CircularProgressIndicator()
-                    : FilledButton.icon(
+                    : UnifiedComponents.primaryButton(
+                        text: t.save_agent,
                         onPressed: _saveAgent,
-                        icon: const Icon(Icons.save),
-                        label: Text(t.save_agent),
+                        icon: LucideIcons.save,
+                        isFullWidth: true,
                       ),
               ],
             ),

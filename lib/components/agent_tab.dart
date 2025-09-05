@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:lucide_icons/lucide_icons.dart';
 import 'package:inventory_app/localization/S.dart';
 import 'package:inventory_app/models/user.dart';
 import 'package:inventory_app/screens/agent_add_screen.dart';
@@ -76,10 +77,10 @@ class _AgentsTabState extends State<AgentsTab> {
                   fontWeight: FontWeight.bold,
                 ),
               ),
-              const SizedBox(height: 16),
+              const SizedBox(height: 8),
               FilledButton.icon(
                 onPressed: _goToAddScreen,
-                icon: const Icon(Icons.person_add_alt),
+                icon: const Icon(LucideIcons.userPlus),
                 label: Text(t.addAgent),
               ),
             ],
@@ -106,14 +107,14 @@ class _AgentsTabState extends State<AgentsTab> {
                         onPressed: () {
                           _fetchAgents(reset: true);
                         },
-                        icon: const Icon(Icons.refresh, size: 18),
+                        icon: const Icon(LucideIcons.refreshCw, size: 18),
                         label: Text(t.refresh, style: TextStyle(fontSize: 12)),
                       ),
 
                       // زر المسح مع نص وحجم أصغر
                       FilledButton.icon(
                         onPressed: _goToAddScreen,
-                        icon: const Icon(Icons.person_add_alt, size: 18),
+                        icon: const Icon(LucideIcons.userPlus, size: 18),
                         label: Text(t.addAgent, style: TextStyle(fontSize: 12)),
                       ),
                     ],
